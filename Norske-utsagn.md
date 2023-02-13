@@ -1,4 +1,5 @@
 Nedover finnes en liste. Dette er fra den nasjonale behandlingstjenesten alle transfolk sendes til hvis de vil ha hjelp fra det offentlige.
+Disse utsagnene brukes som narrative elementer og vises over fiendenes hoder i spillet.
 Dette er bare en brøkdel av hva du risikerer om du søker behandling i det offentlige her i norge.
 Disse spørsmålene stilles ikke bare til voksne, men også til barn i alle aldre.
 
