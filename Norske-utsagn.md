@@ -132,7 +132,7 @@ Disse spørsmålene stilles ikke bare til voksne, men også til barn i alle aldr
 * Forstår det er ubehagelige spørsmål
 * Vi må beskytte nasjonens døttre!
 * Du må være sikker på  avgjørelsen du tar!
-* Vi har fått en eksplosiv økning i antall tenåringsjenter som Ã¸nsker å skifte kjønn
+* Vi har fått en eksplosiv økning i antall tenåringsjenter som ønsker å skifte kjønn
 * Vi vet ikke hva som er grunnen til økningen blant jentene
 * Vi i den nasjonale behandlingstjenesten er opptatt av å gi god behandling etter internasjonale retningslinjer.
 * Vi baserer oss på forskning!
