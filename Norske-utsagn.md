@@ -1,0 +1,1 @@
+Dette er de norske utsagnene.
