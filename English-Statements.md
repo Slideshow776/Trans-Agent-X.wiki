@@ -1,7 +1,7 @@
 Below is a list. This is from the national treatment service all trans people are sent to if they want help from the public.
 These statements are used as narrative elements and appear above the heads of enemies in the game.
 This is only a fraction of what you risk if you seek treatment in the public sector here in Norway.
-These questions are not only asked of adults, but also of children of all ages.
+These questions are not only asked of adults, but also children of all ages.
 
 ## General processing questions and statements
 * How often do you wash your hands?
