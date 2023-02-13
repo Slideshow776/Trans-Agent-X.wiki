@@ -1,0 +1,2 @@
+* [English statements]()
+* [Norske utsagn]()
