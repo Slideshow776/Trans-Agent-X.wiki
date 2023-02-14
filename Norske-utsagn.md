@@ -3,6 +3,8 @@ Disse utsagnene brukes som narrative elementer og vises over fiendenes hoder i s
 Dette er bare en brøkdel av hva du risikerer om du søker behandling i det offentlige her i norge.
 Disse spørsmålene stilles ikke bare til voksne, men også til barn i alle aldre.
 
+Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprinnelige intensjonen er imidlertid intakt.
+
 ## Generelle behandlingsspørsmål og utsagn
 * Hvor ofte vasker du hendene dine?
 * Tenker du på foreldrene dine når du onanerer?
