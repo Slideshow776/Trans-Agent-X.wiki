@@ -3,6 +3,8 @@ These statements are used as narrative elements and appear above the heads of en
 This is only a fraction of what you risk if you seek treatment in the public sector here in Norway.
 These questions are not only asked of adults, but also children of all ages.
 
+Some of these statements are modified to suit the game format. However, the original intent is intact.
+
 ## General processing questions and statements
 * How often do you wash your hands?
 * Do you think about your parents when you masturbate?
