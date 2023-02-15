@@ -129,6 +129,7 @@ Some of these statements are modified to suit the game format. However, the orig
 * Our patients are satisfied with us
 * You are too depressed to get treatment
 * Your appearance is older than your biological age
+* Maybe your just trans because your big brother died?
 
 ## Things Kjersti Guldbrandsen has said
 * The study has been applied for and approved
