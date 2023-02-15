@@ -172,3 +172,5 @@ Some of these statements are modified to suit the game format. However, the orig
 ![statement 0 EN](https://user-images.githubusercontent.com/4059636/219024317-67b0cc99-7bcc-471a-bcd4-b53bd1ea3595.gif)
 ![statement 2 EN](https://user-images.githubusercontent.com/4059636/219024327-750ce20c-c5dd-4bac-a662-6e0e3b2feb97.gif)
 ![statement 3 EN](https://user-images.githubusercontent.com/4059636/219024328-a21f9145-760c-4417-a8ff-3939faa7777d.gif)
+
+[back to the top](https://github.com/Slideshow776/Trans-Agent-X/wiki/English-Statements)
