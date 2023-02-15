@@ -168,6 +168,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Ditt ytre er ikke maksimalt kvinnelig
 * De fleste trans kvinner er hyperfeminine
 
-
 ![statement 1 NO](https://user-images.githubusercontent.com/4059636/219024258-0ec83afb-6ae0-47f5-9184-20a4a44bacec.gif)
 ![statement 2 NO](https://user-images.githubusercontent.com/4059636/219024261-9f74c9ab-968c-416d-85b0-5f48bf55de99.gif)
+
+[tilbake til toppen](https://github.com/Slideshow776/Trans-Agent-X/wiki/Norske-utsagn)
