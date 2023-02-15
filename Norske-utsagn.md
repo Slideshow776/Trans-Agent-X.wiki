@@ -129,6 +129,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Våre pasienter er fornøyde med oss
 * Du er for deprimert for å få behandling
 * Ditt utseende er høyere\nenn din biologiske alder
+* Kanskje du bare er trans fordi storebroren din døde?
 
 ## Ting Kjersti Guldbrandsen har sagt
 * Studien har væt søkt inn og godkjent
