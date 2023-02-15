@@ -5,6 +5,8 @@ These questions are not only asked of adults, but also children of all ages.
 
 Some of these statements are modified to suit the game format. However, the original intent is intact.
 
+![statement 1 EN](https://user-images.githubusercontent.com/4059636/219024324-99331a5f-65c4-471d-9f8b-831cce7431bb.gif)
+
 ## General processing questions and statements
 * How often do you wash your hands?
 * Do you think about your parents when you masturbate?
@@ -165,3 +167,8 @@ Some of these statements are modified to suit the game format. However, the orig
 * Your appearance is not maximally masculine
 * Your appearance is not maximally feminine
 * Most trans women are hyperfeminine
+
+
+![statement 0 EN](https://user-images.githubusercontent.com/4059636/219024317-67b0cc99-7bcc-471a-bcd4-b53bd1ea3595.gif)
+![statement 2 EN](https://user-images.githubusercontent.com/4059636/219024327-750ce20c-c5dd-4bac-a662-6e0e3b2feb97.gif)
+![statement 3 EN](https://user-images.githubusercontent.com/4059636/219024328-a21f9145-760c-4417-a8ff-3939faa7777d.gif)
