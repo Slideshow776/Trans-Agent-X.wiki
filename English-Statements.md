@@ -118,6 +118,15 @@ Some of these statements are modified to suit the game format. However, the orig
 * Often non-binary people find out that they are actually cis
 * We push you to have surgery you don't want
 * We train treatment in the hope that you will give up
+* You BMI is too high
+* You must be in control of your ME to receive treatment
+* Only men have shoes with square toes!
+* We must first investigate whether you have autogynephilia or not
+* If you are considering suicide, you will not receive treatment
+* Your children have to see a psychologist because you are trans
+* Our patients are satisfied with us
+* You are too depressed to get treatment
+* Your appearance is older than your biological age
 
 ## Things Kjersti Guldbrandsen has said
 * The study has been applied for and approved
