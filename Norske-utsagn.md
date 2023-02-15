@@ -5,6 +5,8 @@ Disse spørsmålene stilles ikke bare til voksne, men også til barn i alle aldr
 
 Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprinnelige intensjonen er imidlertid intakt.
 
+![statement 0 NO](https://user-images.githubusercontent.com/4059636/219024251-ca36bcbf-88a5-431b-9a00-b2ae543bd181.gif)
+
 ## Generelle behandlingsspørsmål og utsagn
 * Hvor ofte vasker du hendene dine?
 * Tenker du på foreldrene dine når du onanerer?
@@ -165,3 +167,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Ditt ytre er ikk nmaksimalt mannlig
 * Ditt ytre er ikke maksimalt kvinnelig
 * De fleste trans kvinner er hyperfeminine
+
+
+![statement 1 NO](https://user-images.githubusercontent.com/4059636/219024258-0ec83afb-6ae0-47f5-9184-20a4a44bacec.gif)
+![statement 2 NO](https://user-images.githubusercontent.com/4059636/219024261-9f74c9ab-968c-416d-85b0-5f48bf55de99.gif)
