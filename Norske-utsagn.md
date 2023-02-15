@@ -80,7 +80,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Vi gir kun behandling hvor det er god grunn
 * Det er ikke tilstrekkelig dokumentert å gi hjelp til ikke-binÃ¦re
 * Du må være en samfunnsnyttig borger for å få behandling
-* Vi er misfornøyd med at du Ã¸nsket testikkelproteser!
+* Vi er misfornøyd med at du ønsket testikkelproteser!
 * Du oppfyller ikke kriteriene!
 * Du oppfyller kriteriene!
 * Du har et kvinnelig uttrykk
@@ -99,7 +99,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Du har en kjønnsidentitets-forstyrrelse
 * Du må tåle at vi feilkjønner deg
 * Om du ikke vil ha barn betyr det at du hater dem
-* Vi skriver lÃ¸gner om deg i pasienjournalen
+* Vi skriver løgner om deg i pasienjournalen
 * Du får kanskje ikke behandling om du er psyk
 * Du må vente til du er 16 for å få hormoner
 * Vi forventer en real-life test
