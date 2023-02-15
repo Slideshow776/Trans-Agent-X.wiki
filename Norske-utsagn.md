@@ -118,6 +118,15 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Ofte finner ikke-binære ut at de egentlig er cis
 * Vi presser deg til å ha kirurgi du ikke vil ha
 * Vi trenerer behandling i håp om at du vil gi opp
+* Du har for høy BMI
+* Du må ha kontroll over ME'n din for å få behandling
+* Det er bare menn som har sko med firkantet tupp!
+* Vi må undersøke først om du har autogynephilia
+* Om du vurderer selvmord får du ikke behandling
+* Barna dine må gå til psykolog fordi du er trans
+* Våre pasienter er fornøyde med oss
+* Du er for deprimert for å få behandling
+* Ditt utseende er høyere\nenn din biologiske alder
 
 ## Ting Kjersti Guldbrandsen har sagt
 * Studien har væt søkt inn og godkjent
