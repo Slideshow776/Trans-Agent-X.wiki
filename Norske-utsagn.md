@@ -20,7 +20,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Liker du å sette fyr på ting?
 * Du er ikke fra Bergen
 * Liker du menn eller kvinner?
-* Når debuterte du seksuellt?
+* Når debuterte du seksuelt?
 * Liker du BDSM?
 * Hvordan føles det for deg å få orgasme?
 * Bruker du kjønnsorganet ditt aktivt under sex?
@@ -35,7 +35,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Du opptrer ikke særlig maskulint!
 * Du har en overbevisende kvinnelig habitus
 * Du har en overbevisende mannlig habitus
-* Hvem er du seksuellt tiltrukket av?
+* Hvem er du seksuelt tiltrukket av?
 * Hvor mange seksuelle partnere har du hatt?
 * Du har tatt narkotika på 17. mai og nyttårsaften Hvor mange ganger i uka blir det?
 * Du får ikke fryse ned egg du ikke ønsker å bære selv
@@ -70,7 +70,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Da du hadde seksuell kontakt for første gang, var det med en kvinne?
 * Hvor mange seksuelle partnere har du hatt hittil?
 * Har din kjønnsidentitet blitt påtvunget deg?
-* Kler du deg som det motsatte kjønn for å bli seksuellt opphisset?
+* Kler du deg som det motsatte kjønn for å bli seksuelt opphisset?
 * Som transmann, hvor fornøyd er du med å være kvinne?
 * Har du tenkt på deg selv som en hermafrodite?
 * Hvor fornøyd er du med kroppen din?
