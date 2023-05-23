@@ -128,7 +128,7 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Barna dine må gå til psykolog fordi du er trans
 * Våre pasienter er fornøyde med oss
 * Du er for deprimert for å få behandling
-* Ditt utseende er høyere\nenn din biologiske alder
+* Ditt utseende er høyere enn din biologiske alder
 * Kanskje du bare er trans fordi storebroren din døde?
 * Aktivister demoniserer oss
 
@@ -139,9 +139,9 @@ Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprin
 * Vi er ikke her for å hjelpe deg å blir en lady Gaga!
 * Du kan aldri bli en mann!
 * Du kommer her inn med en frisk kropp men går herfra med en deformert kropp
-* Vi har aldri gitt diagnose til en homofil transseksuell mann fÃ¸r, du er den første jeg vet om med mannlig kjÃ¦reste
+* Vi har aldri gitt diagnose til en homofil transseksuell mann før, du er den første jeg vet om med mannlig kjæreste
 * Du er en klassisk transseksuell så vi tror på deg
-* Det synes jeg er veldig spennende, at man ser at dere som er fÃ¸dt i feil kropp kan vÃ¦re homofile
+* Det synes jeg er veldig spennende, at man ser at dere som er født i feil kropp kan være homofile
 
 ## Ting Kim Tønseth har sagt
 * Forstår det er ubehagelige spørsmål
