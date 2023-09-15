@@ -4,6 +4,7 @@ Dette er bare en brøkdel av hva du risikerer om du søker behandling i det offe
 Disse spørsmålene stilles ikke bare til voksne, men også til barn i alle aldre.
 
 Noen av disse utsagnene er modifisert for å passe til spillformatet. Den opprinnelige intensjonen er imidlertid intakt.
+Spillet "Trans Agent X" [finnes her](https://store.steampowered.com/app/2314960/Trans_Agent_X/).
 
 ![statement 0 NO](https://user-images.githubusercontent.com/4059636/219024251-ca36bcbf-88a5-431b-9a00-b2ae543bd181.gif)
 
