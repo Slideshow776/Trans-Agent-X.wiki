@@ -5,6 +5,8 @@ These questions are not only asked of adults, but also children of all ages.
 
 Some of these statements are modified to suit the game format. However, the original intent is intact.
 
+The game "Trans Agent X" [can be found here](https://store.steampowered.com/app/2314960/Trans_Agent_X/).
+
 ![statement 1 EN](https://user-images.githubusercontent.com/4059636/219024324-99331a5f-65c4-471d-9f8b-831cce7431bb.gif)
 
 ## General processing questions and statements
