@@ -168,7 +168,7 @@ Spillet "Trans Agent X" [finnes her](https://store.steampowered.com/app/2314960/
 * Så praktisk å ha disse freak'ene å forske på!
 * Har du noen arvelige lidelser i familien? t.eks homofili?
 * Transkvinner som ikke ønsker en vagina er freaks
-* Ditt ytre er ikk nmaksimalt mannlig
+* Ditt ytre er ikke maksimalt mannlig
 * Ditt ytre er ikke maksimalt kvinnelig
 * De fleste trans kvinner er hyperfeminine
 
